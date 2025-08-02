@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+ 
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col col-lg-4 col-md-4 col-sm-4 col-4">
+                <img src="./assets/Black White Minimalist Professional Initial Logo.png" alt="" style="height: 80px;">
+
+
+            </div>
+            <div class="col col-lg-8  col-md-8 col-sm-8 col-8">
+
+                <form class=" navbar-search  ">
+                    <div class="row">
+                        <div class="col col-lg-10">
+                            <input class="form-control" type="search" placeholder="Search" aria-label="Search" />
+
+                        </div>
+                        <div class="col col-lg-2">
+                            <button class="btn btn-outline-success" type="submit">Search</button>
+                        </div>
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+        <!-- navbar -->
+
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+                    <!-- Centered nav items -->
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="./medicine.html">Medicines</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="./babycare.html">Baby Care</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="./persnolcar.html">Personal Care</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Organic</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Healthcare Devices</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Lifestyle & Fitness</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Right aligned search button -->
+                <form class="d-flex ms-auto" role="search">
+                    <a class="btn btn-outline-success" href="./login.html" role="button">Log in</a>
+                </form>
+
+            </div>
+        </nav>
+        <!-- slider -->
+        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval="2000">
+                    <img src="https://banner.dawaai.pk/desktop/dgenetics-banner-587.jpg" class="d-block w-100"
+                        alt="...">
+                </div>
+                <div class="carousel-item" data-bs-interval="3000">
+                    <img src="https://banner.dawaai.pk/desktop/doctor-consultation-banner-576.jpg" class="d-block w-100"
+                        alt="...">
+                </div>
+                <div class="carousel-item" data-bs-interval="3000">
+                    <img src="https://banner.dawaai.pk/desktop/diabetes-banner-566.png" class="d-block w-100" alt="...">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <!-- card -->
+        <div class="container-fluid mt-4">
+            <div class="row">
+                <!-- Card 1 -->
+                <div class="col-12 col-sm-6 col-lg-3 mb-4">
+                    <div class="card h-100" style="background-color: #f3cbb5;"  data-aos="flip-up">
+                        <div class="card-body d-flex justify-content-between align-items-center">
+                            <div>
+                                <h5 class="card-title">Have a priscription</h5>
+                                <p class="card-text">Upload priscription and we will create our order </p>
+                                <a href="#" class="btn btn-primary"
+                                    style="background-color: #f7931e; border: 1px solid #f7931e;">Order Now</a>
+                            </div>
+                            <img src="https://static-media.dawaai.pk/img/desktop-rx.webp" alt="icon"
+                                class="img-fluid ms-3" style="width: 90px; height: 90px;">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-12 col-sm-6 col-lg-3 mb-4">
+                    <div class="card h-100" style="background-color: #aee9e8;" data-aos="flip-down">
+                        <div class="card-body d-flex justify-content-between align-items-center">
+                            <div>
+                                <p class="card-text">Speak to Specialist</p>
+                                <h5 class="card-title">Doctor Consultation</h5>
+                                <a href="#" class="btn btn-primary"
+                                    style="background-color: #009f9d; border: 1px solid #009f9d;">Book Now</a>
+                            </div>
+                            <img src="https://static-media.dawaai.pk/img/consultation2.webp" alt="icon"
+                                class="img-fluid ms-3" style="width: 9=90px; height: 90px;">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-12 col-sm-6 col-lg-3 mb-4">
+                    <div class="card h-100" style="background-color: rgb(214, 212, 212);" data-aos="flip-up">
+                        <div class="card-body d-flex justify-content-between align-items-center">
+                            <div>
+                                <p class="card-text">At home Service.</p>
+                                <h5 class="card-title">Home Services</h5>
+                                <a href="#" class="btn btn-primary"
+                                    style="background-color: #003087; border: 1px solid #003087;">Book Now</a>
+                            </div>
+                            <img src="https://static-media.dawaai.pk/img/homeservice2.webp" alt="icon"
+                                class="img-fluid ms-3" style="width: 90px; height: 90px;">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-12 col-sm-6 col-lg-3 mb-4">
+                    <div class="card h-100" style="background-color: #ffe6eb;" data-aos="flip-down">
+                        <div class="card-body d-flex justify-content-between align-items-center">
+                            <div>
+                                <p class="card-text">Lab at Home.</p>
+                                <h5 class="card-title">Lab Tests & Checkups</h5>
+                                <a href="#" class="btn btn-primary"
+                                    style="background-color: #003087; border: 1px solid #003087;">Book Now </a>
+                            </div>
+                            <img src="https://static-media.dawaai.pk/img/desktop-rx.webp" alt="icon"
+                                class="img-fluid ms-3" style="width: 90px; height: 90px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- product -->
+        <nav class="navbar bg-body-tertiary">
+            <div class="container-fluid">
+                <span class="navbar-brand mb-0 h1">POPULAR PRODUCT</span>
+            </div>
+        </nav>
+        <div class="container-fluid mt-4">
+            <div class="row g-3">
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card text-center position-relative">
+                        <!-- Discount Badge -->
+                        <span class="badge bg-light text-primary border position-absolute top-0 end-0 m-2">30%
+                            Off</span>
+
+                        <!-- Product Image -->
+                        <img src="https://product.dawaai.pk/200/dnalm49589_1662379278_1.webp" class="card-img-top p-3"
+                            alt="Almond Oil">
+
+                        <!-- Card Body -->
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold">Almond Oil 120 ml Bottle</h6>
+                            <p class="text-muted mb-1">Oil</p>
+                            <p class="text-muted mb-2">Pack Size: 120 ml</p>
+                            <p class="mb-2">
+                                <span class="fw-bold">Rs 560</span>
+                                <span class="text-decoration-line-through text-danger ms-2">Rs 800.00</span>
+                            </p>
+                            <a href="#" class="btn btn-outline-success w-100">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card text-center position-relative">
+                        <!-- Discount Badge -->
+                        <span class="badge bg-light text-primary border position-absolute top-0 end-0 m-2">52%
+                            Off</span>
+
+                        <!-- Product Image -->
+                        <img src="https://product.dawaai.pk/200/dnalm49589_1662379278_1.webp" class="card-img-top p-3"
+                            alt="Almond Oil">
+
+                        <!-- Card Body -->
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold">Almond Oil 120 ml Bottle</h6>
+                            <p class="text-muted mb-1">Oil</p>
+                            <p class="text-muted mb-2">Pack Size: 120 ml</p>
+                            <p class="mb-2">
+                                <span class="fw-bold">Rs 234</span>
+                                <span class="text-decoration-line-through text-danger ms-2">Rs 500.00</span>
+                            </p>
+                            <a href="#" class="btn btn-outline-success w-100">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card text-center position-relative">
+                        <!-- Discount Badge -->
+                        <span class="badge bg-light text-primary border position-absolute top-0 end-0 m-2">50%
+                            Off</span>
+
+                        <!-- Product Image -->
+                        <img src="https://product.dawaai.pk/200/dawkn943984_1.webp" class="card-img-top p-3"
+                            alt="Almond Oil">
+
+                        <!-- Card Body -->
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold">K9CK MASK Without Filter</h6>
+                            <p class="text-muted mb-1">Other</p>
+                            <p class="text-muted mb-2">Pack Size: 1</p>
+                            <p class="mb-2">
+                                <span class="fw-bold">Rs 600</span>
+                                <span class="text-decoration-line-through text-danger ms-2">Rs 1200.00</span>
+                            </p>
+                            <a href="#" class=" btn btn-outline-success w-100">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card text-center position-relative">
+                        <!-- Discount Badge -->
+                        <span class="badge bg-light text-primary border position-absolute top-0 end-0 m-2">20%
+                            Off</span>
+
+                        <!-- Product Image -->
+                        <img src="https://product.dawaai.pk/200/cancan47695_1640162351_1.webp" class="card-img-top p-3"
+                            alt="Almond Oil">
+
+                        <!-- Card Body -->
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold">FreeStyle Libre Blood Glucose Sensor </h6>
+                            <p class="text-muted mb-1">Pcs</p>
+                            <p class="text-muted mb-2">Pack Size: 1 Pcs</p>
+                            <p class="mb-2">
+                                <span class="fw-bold">Rs 500</span>
+                                <span class="text-decoration-line-through text-danger ms-2">Rs 700.00</span>
+                            </p>
+                            <a href="#" class="btn btn-outline-success w-100">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card text-center position-relative">
+                        <!-- Discount Badge -->
+                        <span class="badge bg-light text-primary border position-absolute top-0 end-0 m-2">30%
+                            Off</span>
+
+                        <!-- Product Image -->
+                        <img src="https://product.dawaai.pk/200/abb46997_1631617655_1.webp" class="card-img-top p-3"
+                            alt="Almond Oil">
+
+                        <!-- Card Body -->
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold">Cosarb Cream pack peaces</h6>
+                            <p class="text-muted mb-1">craem</p>
+                            <p class="text-muted mb-2">Pack Size: 50 gm</p>
+                            <p class="mb-2">
+                                <span class="fw-bold">Rs 560</span>
+                                <span class="text-decoration-line-through text-danger ms-2">Rs 800.00</span>
+                            </p>
+                            <a href="#" class="btn btn-outline-success w-100">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card text-center position-relative">
+                        <!-- Discount Badge -->
+                        <span class="badge bg-light text-primary border position-absolute top-0 end-0 m-2">40%
+                            Off</span>
+
+                        <!-- Product Image -->
+                        <img src="https://product.dawaai.pk/200/dawcos27610_1720518817_1.webp" class="card-img-top p-3"
+                            alt="Almond Oil">
+
+                        <!-- Card Body -->
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold">FreeStyle Libre Buy 4 Get 1 Blood Glucose</h6>
+                            <p class="text-muted mb-1">Pcs</p>
+                            <p class="text-muted mb-2">Pack Size: 1 pcs packet</p>
+                            <p class="mb-2">
+                                <span class="fw-bold">Rs 560</span>
+                                <span class="text-decoration-line-through text-danger ms-2">Rs 900.00</span>
+                            </p>
+                            <a href="#" class="btn btn-outline-success w-100">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- brand -->
+        <nav class="navbar bg-body-tertiary">
+            <div class="container-fluid">
+                <span class="navbar-brand mb-0 h1 justify-content-center">TOP BRAND</span>
+            </div>
+        </nav>
+
+        <div class="container mt-4">
+            <div class="row g-3">
+
+                <!-- Card 1 -->
+                <div class="col-6 col-md-3" data-aos="fade-up-right">
+                    <div class="card text-center border rounded-4 shadow-sm p-3">
+                        <img src="https://brand-images.dawaai.pk/Rec1649314823.jpg" class="mx-auto mb-2" alt="Brand 1">
+                        <p class="mb-0 text-primary fw-medium">Reckitt</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-6 col-md-3" data-aos="zoom-in-left">
+                    <div class="card text-center border rounded-4 shadow-sm p-3">
+                        <img src="https://brand-images.dawaai.pk/GSK1618223198.png" class="mx-auto mb-2" alt="Brand 2">
+                        <p class="mb-0 text-primary fw-medium" >GSK Consumer Healthcare</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-6 col-md-3" data-aos="zoom-in-right">
+                    <div class="card text-center border rounded-4 shadow-sm p-3">
+                        <img src="https://brand-images.dawaai.pk/Get1601545906.png" class="mx-auto mb-2" alt="Brand 3">
+                        <p class="mb-0 text-primary fw-medium">Getz Pharma</p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-6 col-md-3" data-aos="fade-left">
+                    <div class="card text-center border rounded-4 shadow-sm p-3">
+                        <img src="https://brand-images.dawaai.pk/Mar1652085838.png" class="mx-auto mb-2" alt="Brand 4">
+                        <p class="mb-0 text-primary fw-medium">Martin Dow Marker</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <!-- herbal product-->
+        <nav class="navbar bg-body-tertiary">
+            <div class="container-fluid">
+                <span class="navbar-brand mb-0 h1">Homeopathic & Herbal Products</span>
+            </div>
+        </nav>
+        <div class="container-fluid mt-4">
+            <div class="row g-3">
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card text-center position-relative">
+                        <!-- Discount Badge -->
+                        <span class="badge bg-light text-primary border position-absolute top-0 end-0 m-2">30%
+                            Off</span>
+
+                        <!-- Product Image -->
+                        <img src="https://product.dawaai.pk/200/dawcog40971_1.webp" class="card-img-top p-3"
+                            alt="Almond Oil">
+
+                        <!-- Card Body -->
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold">Almond Oil 120 ml Bottle</h6>
+                            <p class="text-muted mb-1">Oil</p>
+                            <p class="text-muted mb-2">Pack Size: 120 ml</p>
+                            <p class="mb-2">
+                                <span class="fw-bold">Rs 560</span>
+                                <span class="text-decoration-line-through text-danger ms-2">Rs 800.00</span>
+                            </p>
+                            <a href="#" class="btn btn-outline-success w-100">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card text-center position-relative">
+                        <!-- Discount Badge -->
+                        <span class="badge bg-light text-primary border position-absolute top-0 end-0 m-2">30%
+                            Off</span>
+
+                        <!-- Product Image -->
+                        <img src="https://product.dawaai.pk/200/hamham48305_1658477188_2.webp" class="card-img-top p-3"
+                            alt="Almond Oil">
+
+                        <!-- Card Body -->
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold">Almond Oil 120 ml Bottle</h6>
+                            <p class="text-muted mb-1">Oil</p>
+                            <p class="text-muted mb-2">Pack Size: 120 ml</p>
+                            <p class="mb-2">
+                                <span class="fw-bold">Rs 560</span>
+                                <span class="text-decoration-line-through text-danger ms-2">Rs 800.00</span>
+                            </p>
+                            <a href="#" class="btn btn-outline-success w-100">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card text-center position-relative">
+                        <!-- Discount Badge -->
+                        <span class="badge bg-light text-primary border position-absolute top-0 end-0 m-2">30%
+                            Off</span>
+
+                        <!-- Product Image -->
+                        <img src="https://product.dawaai.pk/200/fakfak47612_1648111872_1.webp" class="card-img-top p-3"
+                            alt="Almond Oil">
+
+                        <!-- Card Body -->
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold">Almond Oil 120 ml Bottle</h6>
+                            <p class="text-muted mb-1">Oil</p>
+                            <p class="text-muted mb-2">Pack Size: 120 ml</p>
+                            <p class="mb-2">
+                                <span class="fw-bold">Rs 560</span>
+                                <span class="text-decoration-line-through text-danger ms-2">Rs 800.00</span>
+                            </p>
+                            <a href="#" class="btn btn-outline-success w-100">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card text-center position-relative">
+                        <!-- Discount Badge -->
+                        <span class="badge bg-light text-primary border position-absolute top-0 end-0 m-2">30%
+                            Off</span>
+
+                        <!-- Product Image -->
+                        <img src="https://product.dawaai.pk/200/sarsar48811_1650535707_1.webp" class="card-img-top p-3"
+                            alt="Almond Oil">
+
+                        <!-- Card Body -->
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold">Almond Oil 120 ml Bottle</h6>
+                            <p class="text-muted mb-1">Oil</p>
+                            <p class="text-muted mb-2">Pack Size: 120 ml</p>
+                            <p class="mb-2">
+                                <span class="fw-bold">Rs 560</span>
+                                <span class="text-decoration-line-through text-danger ms-2">Rs 800.00</span>
+                            </p>
+                            <a href="#" class="btn btn-outline-success w-100">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card text-center position-relative">
+                        <!-- Discount Badge -->
+                        <span class="badge bg-light text-primary border position-absolute top-0 end-0 m-2">30%
+                            Off</span>
+
+                        <!-- Product Image -->
+                        <img src="https://product.dawaai.pk/200/drrr1837446_1.webp" class="card-img-top p-3"
+                            alt="Almond Oil">
+
+                        <!-- Card Body -->
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold">Almond Oil 120 ml Bottle</h6>
+                            <p class="text-muted mb-1">Oil</p>
+                            <p class="text-muted mb-2">Pack Size: 120 ml</p>
+                            <p class="mb-2">
+                                <span class="fw-bold">Rs 560</span>
+                                <span class="text-decoration-line-through text-danger ms-2">Rs 800.00</span>
+                            </p>
+                            <a href="#" class="btn btn-outline-success w-100">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card text-center position-relative">
+                        <!-- Discount Badge -->
+                        <span class="badge bg-light text-primary border position-absolute top-0 end-0 m-2">30%
+                            Off</span>
+
+                        <!-- Product Image -->
+                        <img src="https://product.dawaai.pk/200/drrr1937449_1.webp" class="card-img-top p-3"
+                            alt="Almond Oil">
+
+                        <!-- Card Body -->
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold">Almond Oil 120 ml Bottle</h6>
+                            <p class="text-muted mb-1">Oil</p>
+                            <p class="text-muted mb-2">Pack Size: 120 ml</p>
+                            <p class="mb-2">
+                                <span class="fw-bold">Rs 560</span>
+                                <span class="text-decoration-line-through text-danger ms-2">Rs 800.00</span>
+                            </p>
+                            <a href="#" class="btn btn-outline-success w-100">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- offers -->
+        <div class="container-fluid mt-4">
+            <div class="row ">
+                <!-- Card 1 -->
+                <div class="col-md-3">
+                    <div class="custom-card" data-aos="fade-down-right">
+                        <img src="https://static-media.dawaai.pk/img/meezan-logo.png" alt="Logo 1">
+                        <p>Get flat 20% off only on Fridays with Meezan Bank Credit/Debit Card. Use Voucher: MeezanFridays</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-3">
+                    <div class="custom-card"  data-aos="flip-left">
+                        <img src="https://static-media.dawaai.pk/img/habib-metro-final.png" alt="Logo 2">
+                        <p>Get up to 25% off medicines when you pay through Habib Metro Cards. Use Voucher: HMBDiscount</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-md-3">
+                    <div class="custom-card"  data-aos="flip-right">
+                        <img src="https://static-media.dawaai.pk/img/hbl.png" alt="Logo 3">
+                        <p>Get 15% off all products and 20% off medicines using HBL debit and credit card. Use Voucher: HBLDiscount</p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-md-3">
+                    <div class="custom-card"  data-aos="fade-down-left">
+                        <img src="https://static-media.dawaai.pk/img/saving-banks-offers/silk.png" alt="Logo 4">
+                        <p>Get 25% off on Visa Signature Credit Card and 15% off on Platinum Cards on medicines only. Use Voucher: SBDiscount</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <!-- herbal product-->
+        <nav class="navbar bg-body-tertiary">
+            <div class="container-fluid">
+                <span class="navbar-brand mb-0 h1">Medical Equipments</span>
+            </div>
+        </nav>
+        <div class="container-fluid mt-4">
+            <div class="row g-3">
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card text-center position-relative">
+                        <!-- Discount Badge -->
+                        <span class="badge bg-light text-primary border position-absolute top-0 end-0 m-2">30%
+                            Off</span>
+
+                        <!-- Product Image -->
+                        <img src="https://product.dawaai.pk/200/acc46572_1626267553_1.webp" class="card-img-top p-3"
+                            alt="Almond Oil">
+
+                        <!-- Card Body -->
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold">Almond Oil 120 ml Bottle</h6>
+                            <p class="text-muted mb-1">Oil</p>
+                            <p class="text-muted mb-2">Pack Size: 120 ml</p>
+                            <p class="mb-2">
+                                <span class="fw-bold">Rs 560</span>
+                                <span class="text-decoration-line-through text-danger ms-2">Rs 800.00</span>
+                            </p>
+                            <a href="#" class="btn btn-outline-success w-100">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card text-center position-relative">
+                        <!-- Discount Badge -->
+                        <span class="badge bg-light text-primary border position-absolute top-0 end-0 m-2">30%
+                            Off</span>
+
+                        <!-- Product Image -->
+                        <img src="https://product.dawaai.pk/200/accacc49449_1662362786_1.webp" class="card-img-top p-3"
+                            alt="Almond Oil">
+
+                        <!-- Card Body -->
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold">Almond Oil 120 ml Bottle</h6>
+                            <p class="text-muted mb-1">Oil</p>
+                            <p class="text-muted mb-2">Pack Size: 120 ml</p>
+                            <p class="mb-2">
+                                <span class="fw-bold">Rs 560</span>
+                                <span class="text-decoration-line-through text-danger ms-2">Rs 800.00</span>
+                            </p>
+                            <a href="#" class="btn btn-outline-success w-100">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card text-center position-relative">
+                        <!-- Discount Badge -->
+                        <span class="badge bg-light text-primary border position-absolute top-0 end-0 m-2">30%
+                            Off</span>
+
+                        <!-- Product Image -->
+                        <img src="https://product.dawaai.pk/200/abb46998_1631617592_1.webp" class="card-img-top p-3"
+                            alt="Almond Oil">
+
+                        <!-- Card Body -->
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold">Almond Oil 120 ml Bottle</h6>
+                            <p class="text-muted mb-1">Oil</p>
+                            <p class="text-muted mb-2">Pack Size: 120 ml</p>
+                            <p class="mb-2">
+                                <span class="fw-bold">Rs 560</span>
+                                <span class="text-decoration-line-through text-danger ms-2">Rs 800.00</span>
+                            </p>
+                            <a href="#" class="btn btn-outline-success w-100">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card text-center position-relative">
+                        <!-- Discount Badge -->
+                        <span class="badge bg-light text-primary border position-absolute top-0 end-0 m-2">30%
+                            Off</span>
+
+                        <!-- Product Image -->
+                        <img src="https://product.dawaai.pk/200/hicsma1757_1671867412_1.webp" class="card-img-top p-3"
+                            alt="Almond Oil">
+
+                        <!-- Card Body -->
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold">Almond Oil 120 ml Bottle</h6>
+                            <p class="text-muted mb-1">Oil</p>
+                            <p class="text-muted mb-2">Pack Size: 120 ml</p>
+                            <p class="mb-2">
+                                <span class="fw-bold">Rs 560</span>
+                                <span class="text-decoration-line-through text-danger ms-2">Rs 800.00</span>
+                            </p>
+                            <a href="#" class="btn btn-outline-success w-100">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card text-center position-relative">
+                        <!-- Discount Badge -->
+                        <span class="badge bg-light text-primary border position-absolute top-0 end-0 m-2">30%
+                            Off</span>
+
+                        <!-- Product Image -->
+                        <img src="https://product.dawaai.pk/200/hicsma1758_3.webp" class="card-img-top p-3"
+                            alt="Almond Oil">
+
+                        <!-- Card Body -->
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold">Almond Oil 120 ml Bottle</h6>
+                            <p class="text-muted mb-1">Oil</p>
+                            <p class="text-muted mb-2">Pack Size: 120 ml</p>
+                            <p class="mb-2">
+                                <span class="fw-bold">Rs 560</span>
+                                <span class="text-decoration-line-through text-danger ms-2">Rs 800.00</span>
+                            </p>
+                            <a href="#" class="btn btn-outline-success w-100">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card text-center position-relative">
+                        <!-- Discount Badge -->
+                        <span class="badge bg-light text-primary border position-absolute top-0 end-0 m-2">30%
+                            Off</span>
+
+                        <!-- Product Image -->
+                        <img src="https://product.dawaai.pk/200/smasma38016_1.webp" class="card-img-top p-3"
+                            alt="Almond Oil">
+
+                        <!-- Card Body -->
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold">Almond Oil 120 ml Bottle</h6>
+                            <p class="text-muted mb-1">Oil</p>
+                            <p class="text-muted mb-2">Pack Size: 120 ml</p>
+                            <p class="mb-2">
+                                <span class="fw-bold">Rs 560</span>
+                                <span class="text-decoration-line-through text-danger ms-2">Rs 800.00</span>
+                            </p>
+                            <a href="#" class="btn btn-outline-success w-100">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="py-5" style="background-color: #f9fafc;">
+  <div class="container">
+    <h3 class="mb-4 text-dark fw-bold">Why Choose Us?</h3>
+    <div class="row text-center">
+
+      <!-- Card 1 -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="card border-0 shadow-sm p-3 h-100">
+          <div class="card-body" data-aos="fade-right">
+            <img src="https://assets.pharmeasy.in/apothecary/images/family.svg?dim=96x0" alt="Users" class="mb-3" style="width:60px;">
+            <h5 class="fw-bold">46 Million+</h5>
+            <p class="text-muted mb-0">Registered users as of<br>Oct 31, 2024</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="card border-0 shadow-sm p-3 h-100">
+          <div class="card-body" data-aos="fade-up-right">
+            <img src="https://assets.pharmeasy.in/apothecary/images/deliveryBoy.svg?dim=96x0" alt="Orders" class="mb-3" style="width:60px;">
+            <h5 class="fw-bold">66 Million+</h5>
+            <p class="text-muted mb-0">Orders on PharmEasy<br>till date</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="card border-0 shadow-sm p-3 h-100">
+          <div class="card-body" data-aos="fade-up-left">
+            <img src="https://assets.pharmeasy.in/apothecary/images/pincodeServed.svg?dim=96x0" alt="Items" class="mb-3" style="width:60px;">
+            <h5 class="fw-bold">60,000+</h5>
+            <p class="text-muted mb-0">Unique items sold last<br>6 months</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="card border-0 shadow-sm p-3 h-100">
+          <div class="card-body" data-aos="fade-left">
+            <img src="https://assets.pharmeasy.in/apothecary/images/locationMarker.svg?dim=96x0" alt="Pin Codes" class="mb-3" style="width:60px;">
+            <h5 class="fw-bold">19,000+</h5>
+            <p class="text-muted mb-0">Pin codes serviced last<br>3 months</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+        <!-- footer -->
+<footer>
+  <div class="container">
+    <div class="row">
+      <!-- Column 1 -->
+      <div class="col-md-3 mb-4">
+        <h6 style="color: green;">DAWAAI</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Covid19</a></li>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Contact us</a></li>
+          <li><a href="#">Delivery</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">FAQ's</a></li>
+          <li><a href="#">Refund Policy</a></li>
+          <li><a href="#">Offers</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 2 -->
+      <div class="col-md-3 mb-4">
+        <h6 style="color: green;">POPULAR CATEGORIES</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Oral Care</a></li>
+          <li><a href="#">Baby Nutrition</a></li>
+          <li><a href="#">Herbal Care</a></li>
+          <li><a href="#">Men's Health</a></li>
+          <li><a href="#">Women's Health</a></li>
+          <li><a href="#">Support & Braces</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3 -->
+      <div class="col-md-3 mb-4">
+        <h6 style="color: green;">CONTACT US</h6>
+        <p>Tel: (021) 111-329-224</p>
+        <p>Email: <a href="mailto:pharmacy@dawaai.pk">pharmacy@dawaai.pk</a></p>
+        <p>200-A, SMCHS, Karachi Sindh</p>
+     
+      </div>
+
+      <!-- Column 4 -->
+      <div class="col-md-3 mb-4">
+        <h6 style="color: green;">CONNECT WITH US</h6>
+        <div class="input-group mb-2">
+          <input type="email" class="form-control" placeholder="Your Email Address">
+          <button class="btn btn-outline-success"><i class="fas fa-paper-plane"></i></button>
+        </div>
+        <small>Sign Up To Receive Latest News and Updates</small>
+        <div class="social-icons mt-2">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+        <div class="mt-3">
+          <img src="https://static-media.dawaai.pk/img/googleplay.png" alt="Google Play" width="120">
+          <img src="https://static-media.dawaai.pk/img/appstore.png" alt="App Store" width="120">
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="bg-primary text-white py-2 mt-4">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6 text-center text-md-start mb-2 mb-md-0">
+        © 2025 KP.pharmacy, All Rights Reserved.
+      </div>
+      <div class="col-md-6 text-center text-md-end">
+        <img src="https://static-media.dawaai.pk/img/payment-method.png" alt="Bank Wire" class="img-fluid mx-1" style="height:24px;">
+        <img src="https://static-media.dawaai.pk/img/payment-method.png" alt="Cash on Delivery" class="img-fluid mx-1" style="height:24px;">
+        <img src="https://static-media.dawaai.pk/img/payment-method.png" alt="Visa" class="img-fluid mx-1" style="height:24px;">
+        <img src="https://static-media.dawaai.pk/img/payment-method.png" alt="MasterCard" class="img-fluid mx-1" style="height:24px;">
+      </div>
+    </div>
+  </div>
+</div>
+</footer>
+
+
+
+
+
+
+
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+            crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js"
+            integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK"
+            crossorigin="anonymous"></script>
+             <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+        <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+        <script>
+            AOS.init();
+        </script>
+
+</body>
+
+</html>
